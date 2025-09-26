@@ -5,7 +5,7 @@ Welcome to my academic portfolio for CEP146!
 ## About Me
 - Name: Caleb
 - Major: CPP
-- Year: 2027
+- Year: 2025
 - Favorite Programming Language: LUAU
 
 ## Course Goals
